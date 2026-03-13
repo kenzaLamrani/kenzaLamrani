@@ -1,51 +1,209 @@
-# Kenza Lamrani
+# 👋 Hi, I'm Kenza Lamrani
 
-Data Engineer specialized in building data pipelines and Big Data platforms.
+🚀 Data Engineer passionate about building scalable data platforms, data pipelines and analytical systems.
 
-## About me
+I specialize in designing modern data architectures combining Big Data technologies, Data Warehouses and Business Intelligence tools.
 
-I am currently a Data Engineer apprentice working on data pipelines, data warehouses and data visualization.
+Currently working on data engineering projects involving distributed processing, cloud data warehouses and data analytics.
 
-My work includes building ETL pipelines, designing data architectures and creating analytics dashboards.
+---
 
-## Technologies
+# 🧠 Core Skills
 
-Python  
-SQL  
-Snowflake  
-Apache Spark  
-Airflow  
-HDFS  
-Talend  
-Power BI  
-Qlik Sense  
+**Data Engineering**
 
-## Projects
+- Data Pipelines
+- ETL / ELT
+- Data Lake Architecture
+- Data Warehouse Modeling
+- Data Integration
+- Data Transformation
 
-### GoodAir Data Platform
+**Big Data**
 
-Big Data platform for collecting and analyzing air quality data.
+- Apache Spark
+- Hadoop HDFS
+- Distributed Processing
 
-Technologies:
-Spark, HDFS, Airflow, PostgreSQL, Docker, Metabase
+**Data Warehousing**
 
-### Snowflake Data Warehouse
+- Snowflake
+- Data Modeling
+- SQL Optimization
 
-Enterprise data warehouse project integrating Oracle data into Snowflake.
+**Programming**
 
-Architecture:
-ODS → DLK → MDM → DWH
+- Python
+- SQL
 
-Technologies:
-Snowflake, SQL, Talend
+**Data Visualization**
 
-### Data Pipeline Chantier
+- Power BI
+- Qlik Sense
+- Metabase
 
-Pipeline for integrating and analyzing construction site data.
+**Data Orchestration**
 
-Technologies:
-SQL, ETL, BI
+- Apache Airflow
 
-## Goal
+**Infrastructure**
 
-I am looking for a Data Engineer position where I can design scalable and robust data architectures.
+- Docker
+- Monitoring (Prometheus / Grafana)
+
+---
+
+# 🏗 Data Engineering Projects
+
+## 🌍 GoodAir Data Platform
+
+End-to-end Big Data platform designed to collect, process and analyze environmental data such as air quality and weather conditions.
+
+### Architecture
+
+API WAQI / OpenWeather  
+↓  
+Apache Spark Ingestion  
+↓  
+Data Lake (HDFS - RAW JSON)  
+↓  
+Spark Data Processing  
+↓  
+PostgreSQL Data Warehouse  
+↓  
+Metabase Dashboards  
+↓  
+Monitoring with Prometheus & Grafana
+
+### Technologies
+
+- Apache Spark
+- Airflow
+- Hadoop HDFS
+- PostgreSQL
+- Docker
+- Prometheus
+- Grafana
+- Metabase
+- Python
+
+### Key Features
+
+✔ Data ingestion from external APIs  
+✔ Raw data storage in Data Lake  
+✔ Distributed processing with Spark  
+✔ Analytical data warehouse  
+✔ Interactive dashboards  
+✔ Monitoring and alerting system
+
+---
+
+## 🏢 Enterprise Data Warehouse – Snowflake
+
+Design and implementation of an enterprise data warehouse integrating operational data from Oracle systems.
+
+### Architecture
+
+Oracle Source Systems  
+↓  
+Talend ETL  
+↓  
+Snowflake ODS  
+↓  
+DLK Layer  
+↓  
+MDM Layer  
+↓  
+DWH Layer  
+↓  
+Business Intelligence
+
+### Technologies
+
+- Snowflake
+- Talend
+- SQL
+- Power BI
+- Qlik Sense
+
+### Objectives
+
+✔ Centralize enterprise data  
+✔ Enable analytics and reporting  
+✔ Improve data governance  
+✔ Provide reliable business indicators
+
+---
+
+## 🚧 Construction Data Pipeline
+
+Development of a data pipeline for processing construction project data.
+
+### Features
+
+✔ Data ingestion and transformation  
+✔ Data quality controls  
+✔ Analytical reporting
+
+### Technologies
+
+- SQL
+- ETL
+- Business Intelligence
+
+---
+
+# 📊 Data Architecture Expertise
+
+Experienced in designing modern data platforms combining:
+
+- Data Lakes
+- Data Warehouses
+- ETL / ELT pipelines
+- Distributed processing
+- Data orchestration
+- Monitoring and observability
+
+---
+
+# 🧩 Tech Stack
+Python
+SQL
+Spark
+Snowflake
+Talend
+Airflow
+HDFS
+PostgreSQL
+Docker
+Power BI
+Qlik Sense
+Metabase
+Prometheus
+Grafana
+---
+
+# 🎓 Education
+
+RNCP Level 7 – Expert in Data Engineering
+
+Master – Numerical Modeling and Analysis
+
+Master – Operations Research
+
+---
+
+# 🎯 Career Goal
+
+I am looking for opportunities as a **Data Engineer** where I can design robust data architectures and build scalable data pipelines to transform raw data into valuable insights.
+
+---
+
+# 📫 Contact
+
+LinkedIn  
+GitHub  
+
+---
+
+⭐ If you like data engineering and modern data architectures, feel free to connect!
